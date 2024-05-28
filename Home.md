@@ -1,35 +1,64 @@
 # PERRY
+- YY/MM/DD - vX.X - Author _XXX_ _XXX_
+> 24/05/29 - v1.0 - Author Perry Chouteau
 
 ## Description
 
 Perry is a project to build an application/game in c/c++. But the main specificity is for now to build everything dynamically with a bunch of interfaces in static libraries & dynamic libraries.
 
-## Interfaces (+1)
+# Project
 
-> Done=✅ InProgress=⚠️ NotStarted=❌ (obviously done means only that there is working version but he can evolve)
+`Done=✅ InProgress=⚠️ NotStarted=❌ (obviously done means only that there is working version but it can evolve)`
 
-- graphics3 ✅
+## Interfaces (+2)
+
+- [igraphic](IGraphic.md) ✅ (can be declined in graphic2 and graphic3 in the futur. for now library that don't support 3D will just do nothing)
   - window ✅
   - graphic ✅
-  - event ⚠️
-- graphic2 ❌ (major change should make the graphic3 inherit from graphic2, but for now there is only graphic3 with not implemented method on abstraction).
-- sound ❌
-- physics ❌
-- engine ⚠️ (for now it's include by default in the project for dynamic loading purpose)
+  - event ✅
+- [iaudio](IAudio.md) ❌
+  - sound
+  - music
+- iphysic ❌
+- [icore](ICore.md) ✅
+- iengine (for now there is no interface, only library derived from interface core)
+- inetwork ❌
 
-## Handled Libraries (+3)
+## [Abstractions](Abstractions.md) (+3)
 
-- Raylib
-- Sfml
-- Sdl
+- graphic
+- sound 
+- physic ⚠️
+- core ✅
+- engine ⚠️
+- physics
+- networks
 
-## Compilation
+## [Extra Libraries](Libraries.md)
 
-- Cmake
+- DynamicLoad ✅
+- ArgsParser ⚠️
+- Ecs ❌
+- Physics ?
 
-Fetching dependencies, Handling static interface, shared abstraction, project, cross platform. cmake is obviously needed.
+## [Compilation](Compilation.md)
 
-## Cross platerform 
+- Cmake ✅
+
+Fetching dependencies, Handling static interface, shared abstraction, project, cross platform. cmake is perfect for all of that.
+
+## Cross platerform
 
 This project will work on windows, macOS, linux (cross-plateform is a mandatory). but for now I start this project on linux, and now I run/update the project on Mac.
 Then all versions until the `BETA` of this project, will only be tested on MacOs.
+
+# [Test](Test.md)
+
+- UnitTest ❌
+- FonctionalTest ❌
+
+- Compilation ✅
+- Core (test core logic) ✅
+- Bind (test keyBinding logic) ✅
+
+## [Licence](Licence.md)
