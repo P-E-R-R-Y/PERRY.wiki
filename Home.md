@@ -1,5 +1,6 @@
 # PERRY
-- YY/MM/DD - vX.X - Author _XXX_ _XXX_
+> YY/MM/DD - vX.X - Author _XXX_ _XXX_
+>
 > 24/05/29 - v1.0 - Author Perry Chouteau
 
 ## Description
